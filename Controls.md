@@ -1,9 +1,13 @@
+## Common
+Any game can be paused with the START button. Pressing START while paused will resume the game.
+
+Pressing SELECT+START while paused will quit the game and return to the game select screen.
+
 ## Skater Dude
 > Show off gnarly skateboard tricks on the road by jumping in time.
 
 ![Screenshot of Skater Dude game](screenshots/skater-dude.png)
 
-### Controls
 - A &mdash; Jump
 
 ## Pancake
@@ -11,7 +15,6 @@
 
 ![Screenshot of Pancake game](screenshots/pancake.png)
 
-### Controls
 - A &mdash; Flip pancake
 
 ## Battleship
@@ -19,7 +22,6 @@
 
 ![Screenshot of Battleship game](screenshots/battleship.png)
 
-### Controls
 - D-Pad &mdash; Fire left
 - A &mdash; Fire right
 
@@ -28,7 +30,6 @@
 
 ![Screenshot of Seagull Serenade game](screenshots/seagull-serenade.png)
 
-### Controls
 - Down &mdash; Low squawk
 - Left/Right &mdash; Mid squawk
 - Up &mdash; High squawk
